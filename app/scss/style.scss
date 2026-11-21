@@ -11,7 +11,14 @@ body {
     color: vars.$color-accent;
 }
 
-
+.promo {
+    background-color: vars.$bg-primary;
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 11px;
+    color: vars.$color-primary;
+    padding: 7px 0 9px;
+}
 
 .header {
     padding: 20px 0 40px;
@@ -151,6 +158,47 @@ body {
 
         }
         
+    }
+}
+
+
+.top {
+    min-height: 90vh;
+  
+    background-repeat: no-repeat;
+    background-size: cover;
+     
+
+    &__inner {
+
+        display: flex;
+        flex-direction: column;
+        align-items: end;
+        
+       
+    }
+
+    &__content {
+        padding: 115px 0 50px;
+        max-width: 446px;
+        margin-right: 134px;
+    }
+
+    &__title {
+        @extend%lora-400;
+        margin-bottom: 60px;
+        font-size: 80px;
+        line-height: 1.2;
+    }
+
+    &__link {
+        display: inline-block;
+        text-transform: uppercase;
+        color: #fff;
+        background-color: vars.$color-accent;
+        padding: 12px 38px;
+        font-size: 20px;
+        border-radius: 3px;
     }
 }
 
